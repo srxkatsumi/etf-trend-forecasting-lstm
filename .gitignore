@@ -1,0 +1,69 @@
+
+# Jupyter Notebook
+
+.ipynb_checkpoints
+
+*/.ipynb_checkpoints/*
+
+dump.rdb
+
+# Python
+
+__pycache__/
+
+*.py[cod]
+
+*.class
+
+# Ambientes Virtuais
+
+venv/
+
+env/
+
+.env
+
+.venv
+
+# Dados (Evite subir datasets pesados)
+
+data/
+
+*.csv
+
+*.parquet
+
+*.json
+
+# Modelos e Pesos (Essencial para seu projeto de LSTM)
+
+*.h5
+
+*.pkl
+
+*.joblib
+
+*.pt
+
+# IDEs
+
+.vscode/
+
+.idea/
+
+# System Files
+
+.DS_Store
+
+.DS_Store?
+
+._*
+
+.Spotlight-V100
+
+.Trashes
+
+ehthumbs.db
+
+Thumbs.db
+
